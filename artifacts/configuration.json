@@ -1,0 +1,28 @@
+{
+    "seed": 42,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "max_epochs": 20,
+    "patience": 4,
+    "device": "mps",
+    "forecast_horizon_hours": 24,
+    "history_windows": {
+        "3h": 15,
+        "6h": 30,
+        "12h": 60
+    },
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.5.0",
+    "aeon": "1.7.0",
+    "torch": "2.16.0",
+    "optuna": "5.1.0",
+    "optimization_trials": 15,
+    "reference_histories": {
+        "Logistic Regression": "Latest",
+        "GRU": "3h",
+        "CNN": "6h"
+    }
+}

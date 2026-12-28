@@ -1,0 +1,29 @@
+# Data manipulation and scientific computing
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.9.1
+xgboost==3.5.0
+aeon==1.7.0
+
+# Deep learning
+torch==2.16.0
+
+# Hyperparameter optimization
+optuna==5.1.0
+
+# Model interpretability
+shap==0.54.1
+
+# Model persistence
+joblib==1.6.0
+
+# Jupyter environment
+jupyterlab==4.7.0
+ipykernel==7.4.0

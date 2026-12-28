@@ -1,0 +1,20 @@
+{
+    "Logistic Regression": {
+        "C": 0.21544346900318823
+    },
+    "GRU": {
+        "hidden_size": 64,
+        "dropout": 0.5,
+        "learning_rate": 0.00020589728197687926,
+        "weight_decay": 3.511356313970405e-05,
+        "batch_size": 512
+    },
+    "CNN": {
+        "filters": 32,
+        "kernel_size": 3,
+        "dropout": 0.1,
+        "learning_rate": 0.0019030368381735816,
+        "weight_decay": 0.0006358358856676254,
+        "batch_size": 512
+    }
+}
