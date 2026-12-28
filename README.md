@@ -10,7 +10,7 @@ I wanted to understand whether observing how the magnetic field of an active reg
 
 Naturally, I expected models capable of learning complex temporal relationships to have a considerable advantage.
 
-What I didn't expect was that **Logistic Regression would outperform every neural network I evaluated on the final test dataset**, or that I could accomplish so much using only the latest magnetic measurements.
+What I didn't expect was that **Logistic Regression would achieve a higher Average Precision than every neural network I evaluated on the final test dataset**, or that I could accomplish so much using only the latest magnetic measurements.
 
 ## Highlights
 
